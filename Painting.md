@@ -11,7 +11,7 @@
 
 ## Moving around
 
-| | View tool | Brush, Eraser, Place |
+| | View tool | Brush, Eraser, Place, Parts |
 | --- | --- | --- |
 | Turn | left button | right button |
 | Zoom | wheel | wheel |
@@ -19,11 +19,23 @@
 
 ## Tools
 
+The tool buttons are icons: two turning arrows, a brush, an eraser, four arrows, a selection with a pointer.
+Hover one for its name and key.
+
 - **View** (V): turns the car; nothing is painted.
 - **Brush** (B) and **Eraser** (E): paint on the selected *paint* layer, straight on the car. The brush is a sphere
   in 3D: a stroke goes across doors, fenders and bumpers without seams, even where the UV layout splits them. It
   paints only the side of the panel facing you.
 - **Place** (M): click or drag on the car to put the selected image or text there.
+- **Parts** (P): click a part of the car (the hood, a door, a bumper…) and the selected layer shows only there;
+  Shift+click hides a part again. The first click gives the layer a mask; hidden parts are red on the car while the
+  tool is on. The status line names the part under the pointer.
+  - **Whole part**: the whole door, hood or bumper as the game moves it (on some race cars the hood is the whole
+    front, fenders included). Without it, or on the body shell (roof, sides, fenders), a click takes one piece.
+  - **The other side too**: the matching part on the other side of the car as well.
+
+  Then **Fill with the brush colour**, the brush, images and texts of that layer stay inside the parts. See
+  [Layers](Layers#masks).
 
 Some parts stay in the colour you chose for the car in the game's garage (on a few cars a wing or some trims): an
 External Livery does not reach them, so the editor shows them in grey and does not paint them.

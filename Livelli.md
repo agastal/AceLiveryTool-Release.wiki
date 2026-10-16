@@ -44,6 +44,10 @@ lato in modo che le scritte restino leggibili; **Specchia l'immagine** la capovo
 pennello nasconde e la gomma mostra, e sull'auto le parti nascoste sono rosse. **Inverti** le scambia, **Rimuovi**
 toglie la maschera. Un riempimento con una maschera è il modo più rapido per dipingere una zona pulita.
 
+Lo strumento **Parti** (P) crea la maschera con un clic: il cofano, una portiera, un paraurti si vedono, il resto
+è nascosto (vedi [Dipingere](Dipingere#strumenti)). Una maschera fatta così si ritocca con **Dipingi la maschera**
+come ogni altra.
+
 ## Base coat
 
 Sotto tutti i livelli c'è il **Base coat**: il suo **Colore** si vede dove la livrea è trasparente, con

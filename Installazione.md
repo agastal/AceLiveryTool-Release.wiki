@@ -33,6 +33,10 @@ che contiene `content.kspkg`). L'app se la ricorda.
 Rifallo dopo un aggiornamento del gioco che cambia le auto: nell'elenco **Auto** della barra in alto scegli
 **Prepara di nuovo le auto dal gioco…**.
 
+Quando una nuova versione dell'app ha bisogno di più informazioni dalle auto (la 0.2.0 legge le loro parti, per lo
+strumento **Parti**), le prepara di nuovo da sola al primo avvio, con una nota nel pannello. Se allora il gioco non
+si trova, l'editor si apre con le auto che ha; **Più tardi** la salta fino alla prossima versione di questo tipo.
+
 ## Disinstallare
 
 Impostazioni di Windows → App → ACE Livery Tool → Disinstalla. Le auto preparate restano in

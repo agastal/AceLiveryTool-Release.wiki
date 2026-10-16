@@ -41,6 +41,9 @@ text still reads; **Mirror the image** flips it.
 eraser shows, and the hidden parts are red on the car. **Invert** swaps them, **Remove** drops the mask. A fill with
 a mask is the quickest way to paint a clean area.
 
+The **Parts** tool (P) makes the mask with a click: the hood, a door, a bumper show, the rest is hidden (see
+[Painting](Painting#tools)). A mask made this way can be touched up with **Paint the mask** like any other.
+
 ## Base coat
 
 Under all the layers is the **Base coat**: its **Colour** shows wherever the livery is clear, with its own

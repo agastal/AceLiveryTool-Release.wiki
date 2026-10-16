@@ -33,6 +33,10 @@ more than one copy, click **Choose the game folder…** and pick the *Assetto Co
 Do it again after a game update that changes the cars: in the **Car** list of the top bar, choose **Prepare the
 cars again from the game…**.
 
+When a new version of the app needs more from the cars (0.2.0 reads their parts, for the **Parts** tool), it
+prepares them again by itself at its first start, with a note in the panel. If the game cannot be found then, the
+editor opens with the cars it has; **Later** skips it until the next such version.
+
 ## Uninstall
 
 Windows Settings → Apps → ACE Livery Tool → Uninstall. The prepared cars stay in
