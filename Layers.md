@@ -1,0 +1,54 @@
+# Layers
+
+*[Italiano](Livelli)*
+
+The livery is a stack of layers, the top one over the others. Click a layer to select it, tick it to show or hide
+it; **▲ ▼** move it, **Duplicate** (two sheets) and **Delete** (the bin) do what they say.
+
+The buttons below the list are icons: a brush, a T, a picture and a grid with a small **+** add a Paint, Text,
+Image or Texture layer. Hover a button to see its name.
+
+## Kinds of layer
+
+- **+ Paint**: an empty layer for the brush and the eraser. **Fill with the brush colour** covers it all (with a
+  mask, only where the mask shows).
+- **+ Text**: text placed on the car. Write it in the box (several lines are fine), choose the **Font** (or
+  **Load…** a .ttf, .otf or .woff), **Bold**, **Italic**, **Colour**, **Outline** and its width, **Letter spacing**.
+- **+ Image**: a PNG, JPG or SVG placed on the car: a logo, a number, a sponsor. It is projected on the body like a
+  sticker, across panels and curves.
+- **+ Texture**: a whole texture already drawn on the UV layout elsewhere (in an image editor). **Alpha cut**
+  makes clear the pixels less opaque than the cut, for example the layout's lines left in an exported PNG.
+
+Every car starts white, with the **UV template** (the body's UV layout as white lines: a guide, hidden at first,
+that shows on the car but is never exported) and an empty **Paint** layer. The game's own liveries are not
+offered as a starting point.
+
+## Placing images and text
+
+With the **Place** tool, drag on the car: the image follows the surface. In the layer's settings, **Width** (in
+centimetres) and **Rotation**; **On the other side too (symmetry)** repeats it mirrored on the other side so that
+text still reads; **Mirror the image** flips it.
+
+## Layer settings
+
+- **Opacity** and **Blend**: Normal, Multiply, Screen, Overlay.
+- **Material**: the layer's own **Roughness**, **Metallic** and **Clear coat**: a matte stripe on a glossy car, a
+  chrome logo. They go to the game with the livery.
+
+## Masks
+
+**Add mask** to hide parts of a layer without erasing them. Tick **Paint the mask**: now the brush hides and the
+eraser shows, and the hidden parts are red on the car. **Invert** swaps them, **Remove** drops the mask. A fill with
+a mask is the quickest way to paint a clean area.
+
+## Base coat
+
+Under all the layers is the **Base coat**: its **Colour** shows wherever the livery is clear, with its own
+**Roughness**, **Metallic** and **Clear coat roughness**. A livery can be only a base coat: hide every layer and
+choose the colour. The export bakes it into the livery, so the car in the game shows it whatever paint it has in
+the garage.
+
+## Windows
+
+On the cars whose body has a windscreen banner (mostly race cars), **Windows** at the top of the sidebar paints it,
+with the same tools and layers. The other cars show only **Body**.
