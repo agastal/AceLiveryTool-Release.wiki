@@ -10,6 +10,27 @@
   ultimo, **Esporta nel gioco…**.
 - **Vista UV** (in alto a destra sull'auto): mostra la texture che stai costruendo, distesa, come la leggerà il gioco.
 
+<table><tr>
+<td valign="top"><img src="https://github.com/agastal/AceLiveryTool-Release/raw/main/media/panel-it.png" alt="La barra laterale con i pulsanti numerati" width="374"></td>
+<td valign="top"><ol>
+<li><b>Annulla · Ripeti</b>: Ctrl+Z · Ctrl+Y.</li>
+<li><b>Carrozzeria · Vetri</b>: cosa dipingi: l'auto o il banner del parabrezza (solo sulle auto che lo hanno).</li>
+<li><b>Vista (V)</b>: ruota l'auto, non dipinge.</li>
+<li><b>Pennello (B)</b>: dipinge sul livello di pittura selezionato.</li>
+<li><b>Gomma (E)</b>: cancella dal livello di pittura selezionato.</li>
+<li><b>Posiziona (M)</b>: clic sull'auto: mette lì l'immagine o il testo selezionato.</li>
+<li><b>Parti (P)</b>: mostra il livello selezionato solo su alcune parti: cofano, portiere, paraurti…</li>
+<li><b>Visibile</b>: la casella mostra o nasconde il livello.</li>
+<li><b>+ Pittura</b>: un livello nuovo da dipingere.</li>
+<li><b>+ Testo</b>: una scritta da posare sull'auto.</li>
+<li><b>+ Immagine</b>: un logo o un'immagine (PNG, JPG, SVG).</li>
+<li><b>+ Texture</b>: una texture intera già disegnata sul template UV.</li>
+<li><b>Sposta su · giù</b>: l'ordine dei livelli: quello in alto copre gli altri.</li>
+<li><b>Duplica</b>: copia il livello selezionato.</li>
+<li><b>Elimina</b>: elimina il livello selezionato (Ctrl+Z lo riporta).</li>
+</ol></td>
+</tr></table>
+
 ## Muoversi
 
 | | Strumento Vista | Pennello, Gomma, Posiziona, Parti |
