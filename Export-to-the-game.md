@@ -14,7 +14,7 @@ linked to **one car of your garage** (not to the car model).
 
 ## Exporting
 
-**Export to the game…** (last button of the sidebar, *File → Export to the game…*, Ctrl+E) opens a small window:
+**Export to the game…** (the orange button at the top right, *File → Export to the game…*, Ctrl+E) opens a small window:
 
 - **Livery name**: the name of the livery's folder. The game does not show it: you recognise the livery by its
   look.

@@ -14,7 +14,7 @@ Assetto Corsa EVO accetta le tue livree come **External Livery**: una cartella i
 
 ## Esportare
 
-**Esporta nel gioco…** (ultimo pulsante della barra laterale, *File → Esporta nel gioco…*, Ctrl+E) apre una piccola
+**Esporta nel gioco…** (il pulsante arancione in alto a destra, *File → Esporta nel gioco…*, Ctrl+E) apre una piccola
 finestra:
 
 - **Nome livrea**: il nome della cartella della livrea. Il gioco non lo mostra: la livrea si riconosce dall'aspetto.

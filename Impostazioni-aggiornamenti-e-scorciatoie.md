@@ -23,6 +23,7 @@ progetto.
 | Maiusc+clic (Parti) | nasconde la parte invece di mostrarla |
 | [ e ] | pennello più piccolo / più grande |
 | 1, 3, 7 (tastierino o riga dei numeri) | vista di fronte, lato destro, dall'alto; con Ctrl: retro, lato sinistro, dal basso |
+| U | Vista UV: mostra o nasconde la texture distesa |
 | Alt + trascina sull'auto | la vista scatta sulla più vicina tra fronte, retro, lati, sopra, sotto (non si dipinge) |
 | Ctrl+Z, Ctrl+Y (o Ctrl+Shift+Z) | annulla, ripeti |
 | Ctrl+S, Ctrl+Shift+S | salva, salva come |

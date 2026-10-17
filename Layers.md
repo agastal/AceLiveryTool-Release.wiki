@@ -10,7 +10,7 @@ Image or Texture layer. Hover a button to see its name.
 
 <table><tr>
 <td valign="top"><img src="https://github.com/agastal/AceLiveryTool-Release/raw/main/media/panel-en.png" alt="The sidebar with the buttons numbered" width="374"></td>
-<td valign="top"><ol start="8">
+<td valign="top"><ol start="7">
 <li><b>Visible</b>: the box shows or hides the layer.</li>
 <li><b>+ Paint</b>: a new layer to paint on.</li>
 <li><b>+ Text</b>: text to place on the car.</li>
