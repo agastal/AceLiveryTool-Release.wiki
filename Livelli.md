@@ -11,7 +11,7 @@ un livello di Pittura, Testo, Immagine o Texture. Passa il mouse su un pulsante 
 
 <table><tr>
 <td valign="top"><img src="https://github.com/agastal/AceLiveryTool-Release/raw/main/media/panel-it.png" alt="La barra laterale con i pulsanti numerati" width="374"></td>
-<td valign="top"><ol start="7">
+<td valign="top"><ol start="8">
 <li><b>Visibile</b>: la casella mostra o nasconde il livello.</li>
 <li><b>+ Pittura</b>: un livello nuovo da dipingere.</li>
 <li><b>+ Testo</b>: una scritta da posare sull'auto.</li>

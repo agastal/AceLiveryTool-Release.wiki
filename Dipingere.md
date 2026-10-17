@@ -17,6 +17,7 @@
 <li><b>Vista (V)</b>: ruota l'auto, non dipinge.</li>
 <li><b>Pennello (B)</b>: dipinge sul livello di pittura selezionato.</li>
 <li><b>Gomma (E)</b>: cancella dal livello di pittura selezionato.</li>
+<li><b>Sfumatura (G)</b>: riempie il livello di pittura da un colore a un altro.</li>
 <li><b>Posiziona (M)</b>: clic sull'auto: mette lì l'immagine o il testo selezionato.</li>
 <li><b>Parti (P)</b>: mostra il livello selezionato solo su alcune parti: cofano, portiere, paraurti…</li>
 <li><b>Visibile</b>: la casella mostra o nasconde il livello.</li>
@@ -32,7 +33,7 @@
 
 ## Muoversi
 
-| | Strumento Vista | Pennello, Gomma, Posiziona, Parti |
+| | Strumento Vista | Pennello, Gomma, Sfumatura, Posiziona, Parti |
 | --- | --- | --- |
 | Ruotare | tasto sinistro | tasto destro |
 | Zoom | rotella | rotella |
@@ -40,13 +41,20 @@
 
 ## Strumenti
 
-I pulsanti degli strumenti sono icone: due frecce che girano, un pennello, una gomma, quattro frecce, una selezione
+I pulsanti degli strumenti sono icone: due frecce che girano, un pennello, una gomma, un rettangolo a righe, quattro frecce, una selezione
 con un puntatore. Passaci sopra per vederne il nome e il tasto.
 
 - **Vista** (V): ruota l'auto; non dipinge niente.
 - **Pennello** (B) e **Gomma** (E): dipingono sul livello di *pittura* selezionato, direttamente sull'auto. Il
   pennello è una sfera in 3D: un tratto passa su porte, parafanghi e paraurti senza cuciture, anche dove il layout UV
   li divide. Dipinge solo il lato del pannello rivolto verso di te.
+- **Sfumatura** (G): trascina sull'auto da dove la sfumatura comincia a dove finisce; il livello di *pittura*
+  selezionato si riempie dal colore **Da** al colore **A** (o, con **Fino a trasparente**, fino a niente). Oltre i due
+  capi resta il colore del capo, su tutta l'auto: con una maschera (lo strumento *Parti*) resta dove vuoi. **Lineare**
+  va dritta lungo il trascinamento, come lo vedi; **Radiale** fa cerchi intorno al punto di partenza. ⇅ scambia i due
+  colori. Con **Simmetria sinistra/destra** l'altro lato dell'auto è uguale. Mentre trascini la vedi sull'auto, al
+  rilascio resta; un clic senza trascinare non fa niente. Se stai dipingendo la maschera del livello, la sfumatura
+  nasconde il livello al punto di partenza e lo lascia com'era alla fine: il livello sfuma via.
 - **Posiziona** (M): clicca o trascina sull'auto per mettere lì l'immagine o il testo selezionato.
 - **Parti** (P): clicca una parte dell'auto (il cofano, una portiera, un paraurti…) e il livello selezionato si vede
   solo lì; Maiusc+clic nasconde di nuovo una parte. Il primo clic crea al livello una maschera; mentre lo strumento
@@ -74,6 +82,9 @@ finiture): una External Livery non le raggiunge, quindi l'editor le mostra in gr
   ha trasparenza, non dipingono).
 - **Variazioni**: **Spaziatura** tra le pennellate, **Rotazione**, **Segue la direzione del tratto**, **Rotazione
   casuale**, **Dimensione casuale**, **Dispersione**.
+- **Linee dritte**: Maiusc + clic traccia una linea dritta dalla fine dell'ultimo tratto al punto cliccato; tenendo
+  premuto si vede la linea mentre la si sposta, e resta dove si lascia il pulsante. Con Maiusc già premuto al primo
+  tratto, la linea parte dal punto premuto. È dritta come la si vede: segue la carrozzeria sotto di essa.
 - **Simmetria sinistra/destra**: ogni pennellata viene dipinta anche sull'altro lato dell'auto.
 - **Pressione della penna**, con una tavoletta grafica (compare dopo il primo tocco della penna): **Il raggio segue la
   pressione della penna** e **Raggio minimo**, il raggio quando la penna sfiora appena. Su una tavoletta Wacom

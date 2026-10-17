@@ -18,9 +18,10 @@ only a setup signed by its publisher), closes, installs and opens again. Save yo
 
 | Keys | |
 | --- | --- |
-| V, B, E, M, P | View, Brush, Eraser, Place, Parts |
+| V, B, E, G, M, P | View, Brush, Eraser, Gradient, Place, Parts |
 | Shift+click (Parts) | hide the part instead of showing it |
 | [ and ] | smaller / larger brush |
+| Shift + click (or drag) with the brush or eraser | a straight line from the end of the last stroke |
 | 1, 3, 7 (numpad or top row) | front, right side, top view; with Ctrl: back, left side, bottom |
 | U | UV view: show or hide the flat texture |
 | Alt + drag on the car | the view jumps to the nearest of front, back, sides, top, bottom (nothing is painted) |

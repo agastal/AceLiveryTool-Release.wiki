@@ -19,9 +19,10 @@ progetto.
 
 | Tasti | |
 | --- | --- |
-| V, B, E, M, P | Vista, Pennello, Gomma, Posiziona, Parti |
+| V, B, E, G, M, P | Vista, Pennello, Gomma, Sfumatura, Posiziona, Parti |
 | Maiusc+clic (Parti) | nasconde la parte invece di mostrarla |
 | [ e ] | pennello più piccolo / più grande |
+| Maiusc + clic (o trascina) col pennello o la gomma | linea dritta dalla fine dell'ultimo tratto |
 | 1, 3, 7 (tastierino o riga dei numeri) | vista di fronte, lato destro, dall'alto; con Ctrl: retro, lato sinistro, dal basso |
 | U | Vista UV: mostra o nasconde la texture distesa |
 | Alt + trascina sull'auto | la vista scatta sulla più vicina tra fronte, retro, lati, sopra, sotto (non si dipinge) |

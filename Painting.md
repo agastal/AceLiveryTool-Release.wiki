@@ -17,6 +17,7 @@
 <li><b>View (V)</b>: turns the car, paints nothing.</li>
 <li><b>Brush (B)</b>: paints on the selected paint layer.</li>
 <li><b>Eraser (E)</b>: erases from the selected paint layer.</li>
+<li><b>Gradient (G)</b>: fills the paint layer from one colour to another.</li>
 <li><b>Place (M)</b>: click the car: puts the selected image or text there.</li>
 <li><b>Parts (P)</b>: shows the selected layer only on some parts: hood, doors, bumpers…</li>
 <li><b>Visible</b>: the box shows or hides the layer.</li>
@@ -32,7 +33,7 @@
 
 ## Moving around
 
-| | View tool | Brush, Eraser, Place, Parts |
+| | View tool | Brush, Eraser, Gradient, Place, Parts |
 | --- | --- | --- |
 | Turn | left button | right button |
 | Zoom | wheel | wheel |
@@ -40,13 +41,20 @@
 
 ## Tools
 
-The tool buttons are icons: two turning arrows, a brush, an eraser, four arrows, a selection with a pointer.
+The tool buttons are icons: two turning arrows, a brush, an eraser, a striped rectangle, four arrows, a selection with a pointer.
 Hover one for its name and key.
 
 - **View** (V): turns the car; nothing is painted.
 - **Brush** (B) and **Eraser** (E): paint on the selected *paint* layer, straight on the car. The brush is a sphere
   in 3D: a stroke goes across doors, fenders and bumpers without seams, even where the UV layout splits them. It
   paints only the side of the panel facing you.
+- **Gradient** (G): drag on the car from where the gradient starts to where it ends; the selected *paint* layer
+  fills from the **From** colour to the **To** colour (or, with **To transparent**, to nothing). Beyond either end the
+  colour of that end stays, over the whole car: with a mask (the *Parts* tool) it stays where you want. **Linear**
+  runs straight along the drag, as you see it; **Radial** makes circles around the start. ⇅ swaps the two colours.
+  With **Left/right symmetry** the other side of the car is the same. While you drag it shows on the car, on release
+  it stays; a click without a drag does nothing. When you are painting the layer's mask, the gradient hides the
+  layer at the start and leaves it as it was at the end: the layer fades out.
 - **Place** (M): click or drag on the car to put the selected image or text there.
 - **Parts** (P): click a part of the car (the hood, a door, a bumper…) and the selected layer shows only there;
   Shift+click hides a part again. The first click gives the layer a mask; hidden parts are red on the car while the
@@ -73,6 +81,9 @@ External Livery does not reach them, so the editor shows them in grey and does n
   transparency, do not paint).
 - **Variations**: **Spacing** between dabs, **Rotation**, **Follows the stroke**, **Random rotation**, **Random
   size**, **Scatter**.
+- **Straight lines**: Shift + click draws a straight line from the end of the last stroke to the point clicked; held
+  down, the line shows while it moves, and it stays where the button is let go. With no stroke yet, the line starts
+  where it was pressed. It is straight as seen: it follows the body under it.
 - **Left/right symmetry**: every dab is painted on the other side of the car too.
 - **Pen pressure**, with a drawing tablet (shown after the pen's first touch): **Radius follows pen pressure** and
   **Minimum radius**, the radius when the pen barely touches. On a Wacom tablet *Use Windows Ink* must be on in its
