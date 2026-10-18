@@ -74,7 +74,8 @@ External Livery does not reach them, so the editor shows them in grey and does n
 - **Brush**: ten ready-made brushes, each with its preview: Hard round, Soft round, Spray, Chalk, Bristles,
   Marker, Calligraphy nib, Spatter, Stipple, Stars. They set the tip and the variations; colour, radius and opacity
   stay yours, and everything can be changed afterwards.
-- **Colour**, **Radius** (in centimetres on the car; `[` and `]` change it), **Opacity**.
+- **Colour**, **Radius** (in centimetres on the car; `[` and `]` change it), **Opacity**. A circle under the pointer
+  shows where and how wide the brush paints (two with the symmetry).
 - **Tip**: **Round** (with **Hardness**), **Spray** (speckles: **Density** and **Grain** in millimetres), **Chalk**
   (a grain fixed on the car, like rough paper: **Density** and **Grain**) or **Stamp** (star, square, stripe, splat,
   bristles, marker, nib, or **Load…** any image: its transparent parts, or light parts if it has no

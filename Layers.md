@@ -28,6 +28,8 @@ Image or Texture layer. Hover a button to see its name.
   mask, only where the mask shows).
 - **+ Text**: text placed on the car. Write it in the box (several lines are fine), choose the **Font** (or
   **Load…** a .ttf, .otf or .woff), **Bold**, **Italic**, **Colour**, **Outline** and its width, **Letter spacing**.
+  **Warp** bends it as in Illustrator (**Arc**, **Arch**, **Bulge**, **Flag**) and **Bend** says how much, from
+  -100% to 100% (negative bends the other way).
 - **+ Image**: a PNG, JPG or SVG placed on the car: a logo, a number, a sponsor. It is projected on the body like a
   sticker, across panels and curves.
 - **+ Texture**: a whole texture already drawn on the UV layout elsewhere (in an image editor). **Alpha cut**

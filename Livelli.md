@@ -29,7 +29,8 @@ un livello di Pittura, Testo, Immagine o Texture. Passa il mouse su un pulsante 
   maschera, solo dove la maschera mostra).
 - **+ Testo**: una scritta posata sull'auto. Scrivila nel riquadro (anche su più righe), scegli il **Font** (o
   **Carica…** un .ttf, .otf o .woff), **Grassetto**, **Corsivo**, **Colore**, **Contorno** e il suo spessore,
-  **Spaziatura lettere**.
+  **Spaziatura lettere**. **Curvatura** la piega come in Illustrator (**Arco**, **Arcata**, **Rigonfiamento**,
+  **Bandiera**) e **Piega** dice quanto, da -100% a 100% (in negativo piega dall'altra parte).
 - **+ Immagine**: un PNG, JPG o SVG posato sull'auto: un logo, un numero, uno sponsor. Viene proiettato sulla
   carrozzeria come un adesivo, a cavallo di pannelli e curve.
 - **+ Texture**: una texture intera già disegnata sul layout UV altrove (in un programma di grafica). **Taglio

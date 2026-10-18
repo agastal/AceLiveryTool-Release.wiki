@@ -75,7 +75,8 @@ finiture): una External Livery non le raggiunge, quindi l'editor le mostra in gr
 - **Pennello**: dieci pennelli pronti, ognuno con la sua anteprima: Tondo duro, Tondo morbido, Spruzzo, Gesso,
   Setole, Pennarello, Pennino calligrafico, Schizzi, Puntinato, Stelle. Impostano punta e variazioni; colore, raggio
   e opacità restano i tuoi, e tutto si può ritoccare dopo.
-- **Colore**, **Raggio** (in centimetri sull'auto; `[` e `]` lo cambiano), **Opacità**.
+- **Colore**, **Raggio** (in centimetri sull'auto; `[` e `]` lo cambiano), **Opacità**. Un cerchio sotto il
+  puntatore mostra dove e quanto largo dipinge il pennello (due con la simmetria).
 - **Punta**: **Tonda** (con **Durezza**), **Spruzzo** (puntini: **Densità** e **Grana** in millimetri), **Gesso**
   (una grana ferma sull'auto, come carta ruvida: **Densità** e **Grana**) o **Timbro** (stella, quadrato, riga,
   schizzo, setole, pennarello, pennino, oppure **Carica…** un'immagine qualsiasi: le parti trasparenti, o chiare se non
