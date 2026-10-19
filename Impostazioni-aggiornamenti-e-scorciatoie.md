@@ -20,6 +20,7 @@ progetto.
 | Tasti | |
 | --- | --- |
 | V, B, E, G, M, P | Vista, Pennello, Gomma, Sfumatura, Posiziona, Parti |
+| Maiusc + trascina, Ctrl + trascina (Posiziona) | ridimensiona, ruota l'immagine o il testo (Ctrl+Maiusc: a passi di 15°) |
 | Maiusc+clic (Parti) | nasconde la parte invece di mostrarla |
 | [ e ] | pennello più piccolo / più grande |
 | Maiusc + clic (o trascina) col pennello o la gomma | linea dritta dalla fine dell'ultimo tratto |

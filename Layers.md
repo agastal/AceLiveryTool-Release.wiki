@@ -42,7 +42,7 @@ offered as a starting point.
 ## Placing images and text
 
 With the **Place** tool, drag on the car: the image follows the surface. In the layer's settings, **Width** (in
-centimetres) and **Rotation**; **On the other side too (symmetry)** repeats it mirrored on the other side so that
+centimetres) and **Rotation** (or, on the car, **Shift** + drag to resize and **Ctrl** + drag to turn); **On the other side too (symmetry)** repeats it mirrored on the other side so that
 text still reads; **Mirror the image** flips it.
 
 ## Layer settings

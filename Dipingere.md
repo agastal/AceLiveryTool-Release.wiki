@@ -55,7 +55,8 @@ con un puntatore. Passaci sopra per vederne il nome e il tasto.
   colori. Con **Simmetria sinistra/destra** l'altro lato dell'auto è uguale. Mentre trascini la vedi sull'auto, al
   rilascio resta; un clic senza trascinare non fa niente. Se stai dipingendo la maschera del livello, la sfumatura
   nasconde il livello al punto di partenza e lo lascia com'era alla fine: il livello sfuma via.
-- **Posiziona** (M): clicca o trascina sull'auto per mettere lì l'immagine o il testo selezionato.
+- **Posiziona** (M): clicca o trascina sull'auto per mettere lì l'immagine o il testo selezionato; **Maiusc** +
+  trascina lo ingrandisce o rimpicciolisce, **Ctrl** + trascina lo ruota (premendo anche Maiusc, a passi di 15°).
 - **Parti** (P): clicca una parte dell'auto (il cofano, una portiera, un paraurti…) e il livello selezionato si vede
   solo lì; Maiusc+clic nasconde di nuovo una parte. Il primo clic crea al livello una maschera; mentre lo strumento
   è attivo le parti nascoste sono rosse sull'auto. La barra di stato dice il nome della parte sotto il puntatore.
@@ -72,13 +73,15 @@ finiture): una External Livery non le raggiunge, quindi l'editor le mostra in gr
 
 ## Impostazioni del pennello
 
-- **Pennello**: dieci pennelli pronti, ognuno con la sua anteprima: Tondo duro, Tondo morbido, Spruzzo, Gesso,
+- **Pennello**: undici pennelli pronti, ognuno con la sua anteprima: Tondo duro, Tondo morbido, Spruzzo, Gesso, Fibra di carbonio,
   Setole, Pennarello, Pennino calligrafico, Schizzi, Puntinato, Stelle. Impostano punta e variazioni; colore, raggio
   e opacità restano i tuoi, e tutto si può ritoccare dopo.
 - **Colore**, **Raggio** (in centimetri sull'auto; `[` e `]` lo cambiano), **Opacità**. Un cerchio sotto il
   puntatore mostra dove e quanto largo dipinge il pennello (due con la simmetria).
 - **Punta**: **Tonda** (con **Durezza**), **Spruzzo** (puntini: **Densità** e **Grana** in millimetri), **Gesso**
-  (una grana ferma sull'auto, come carta ruvida: **Densità** e **Grana**) o **Timbro** (stella, quadrato, riga,
+  (una grana ferma sull'auto, come carta ruvida: **Densità** e **Grana**), **Carbonio** (una trama di fibra di
+  carbonio nel colore del pennello: grigio scuro per il carbonio classico; **Grana** è la larghezza di un filo; poi
+  **Riempi col colore del pennello** riempie di carbonio) o **Timbro** (stella, quadrato, riga,
   schizzo, setole, pennarello, pennino, oppure **Carica…** un'immagine qualsiasi: le parti trasparenti, o chiare se non
   ha trasparenza, non dipingono).
 - **Variazioni**: **Spaziatura** tra le pennellate, **Rotazione**, **Segue la direzione del tratto**, **Rotazione

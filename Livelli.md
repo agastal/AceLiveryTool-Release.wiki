@@ -44,7 +44,8 @@ gioco non vengono proposte come punto di partenza.
 ## Posizionare immagini e testi
 
 Con lo strumento **Posiziona**, trascina sull'auto: l'immagine segue la superficie. Nelle impostazioni del livello,
-**Larghezza** (in centimetri) e **Rotazione**; **Anche sull'altro lato (simmetria)** la ripete specchiata sull'altro
+**Larghezza** (in centimetri) e **Rotazione** (oppure, sull'auto, **Maiusc** + trascina per ridimensionare e
+**Ctrl** + trascina per ruotare); **Anche sull'altro lato (simmetria)** la ripete specchiata sull'altro
 lato in modo che le scritte restino leggibili; **Specchia l'immagine** la capovolge.
 
 ## Impostazioni del livello

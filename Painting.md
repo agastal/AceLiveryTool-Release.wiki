@@ -55,7 +55,8 @@ Hover one for its name and key.
   With **Left/right symmetry** the other side of the car is the same. While you drag it shows on the car, on release
   it stays; a click without a drag does nothing. When you are painting the layer's mask, the gradient hides the
   layer at the start and leaves it as it was at the end: the layer fades out.
-- **Place** (M): click or drag on the car to put the selected image or text there.
+- **Place** (M): click or drag on the car to put the selected image or text there; **Shift** + drag makes it larger
+  or smaller, **Ctrl** + drag turns it (press Shift too for steps of 15°).
 - **Parts** (P): click a part of the car (the hood, a door, a bumper…) and the selected layer shows only there;
   Shift+click hides a part again. The first click gives the layer a mask; hidden parts are red on the car while the
   tool is on. The status line names the part under the pointer.
@@ -71,13 +72,15 @@ External Livery does not reach them, so the editor shows them in grey and does n
 
 ## Brush settings
 
-- **Brush**: ten ready-made brushes, each with its preview: Hard round, Soft round, Spray, Chalk, Bristles,
+- **Brush**: eleven ready-made brushes, each with its preview: Hard round, Soft round, Spray, Chalk, Carbon fibre, Bristles,
   Marker, Calligraphy nib, Spatter, Stipple, Stars. They set the tip and the variations; colour, radius and opacity
   stay yours, and everything can be changed afterwards.
 - **Colour**, **Radius** (in centimetres on the car; `[` and `]` change it), **Opacity**. A circle under the pointer
   shows where and how wide the brush paints (two with the symmetry).
 - **Tip**: **Round** (with **Hardness**), **Spray** (speckles: **Density** and **Grain** in millimetres), **Chalk**
-  (a grain fixed on the car, like rough paper: **Density** and **Grain**) or **Stamp** (star, square, stripe, splat,
+  (a grain fixed on the car, like rough paper: **Density** and **Grain**), **Carbon** (a carbon fibre weave in the
+  brush's colour: dark grey for classic carbon; **Grain** is the width of a strand; **Fill with the brush colour**
+  then fills with carbon) or **Stamp** (star, square, stripe, splat,
   bristles, marker, nib, or **Load…** any image: its transparent parts, or light parts if it has no
   transparency, do not paint).
 - **Variations**: **Spacing** between dabs, **Rotation**, **Follows the stroke**, **Random rotation**, **Random
