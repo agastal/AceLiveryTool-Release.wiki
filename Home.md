@@ -17,6 +17,7 @@ Un editor 3D di livree per Assetto Corsa EVO: si dipinge sull'auto, si posano lo
 | [Painting](Painting) | [Dipingere](Dipingere) |
 | [Layers](Layers) | [Livelli](Livelli) |
 | [Export to the game](Export-to-the-game) | [Esportare nel gioco](Esportare-nel-gioco) |
+| [Sharing liveries](Sharing-liveries) | [Condividere le livree](Condividere-le-livree) |
 | [Projects](Projects) | [Progetti](Progetti) |
 | [Settings, updates and shortcuts](Settings-updates-and-shortcuts) | [Impostazioni, aggiornamenti e scorciatoie](Impostazioni-aggiornamenti-e-scorciatoie) |
 | [Privacy](Privacy) | [Privacy](Privacy-it) |

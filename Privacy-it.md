@@ -17,7 +17,9 @@ ACE Livery Tool non chiede account, e-mail o password, e non invia niente che ri
   livree in `Saved Games\ACE\ExternalLiveries` per elencarle.
 - Tiene le sue impostazioni (lingua, ultima auto, la cartella del gioco che hai scelto, posizione e dimensione della
   finestra) in `%APPDATA%\com.aceliverytool.app` e `%LOCALAPPDATA%\com.aceliverytool.app`.
-- Scrive solo lì, in `Saved Games\ACE\ExternalLiveries\` quando esporti, e nei file di progetto che salvi. Una
+- Scrive solo lì, in `Saved Games\ACE\ExternalLiveries\` quando esporti o installi una livrea condivisa, e nei
+  file di progetto e negli zip che salvi. Solo quando installi una livrea condivisa con **Usarla sulla mia auto** e
+  un'auto nuova, aggiunge quell'auto al tuo garage (un file in `Saved Games\ACE\ProfileData\…\SavedCars`). Una
   livrea che elimini dall'app finisce nel Cestino; una che disattivi in
   `Saved Games\ACE\ExternalLiveries_off`.
 - Niente del gioco è incluso nell'app né viene inviato da qualche parte.

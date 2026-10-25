@@ -17,7 +17,8 @@ ACE Livery Tool asks for no account, e-mail or password, and sends nothing about
   liveries in `Saved Games\ACE\ExternalLiveries` to list them.
 - It keeps its settings (language, last car, the game folder you chose, the window's place and size) in
   `%APPDATA%\com.aceliverytool.app` and `%LOCALAPPDATA%\com.aceliverytool.app`.
-- It writes only there, into `Saved Games\ACE\ExternalLiveries\` when you export, and to the project files you
-  save. A livery you delete from the app goes to the Recycle Bin; one you turn off goes to
+- It writes only there, into `Saved Games\ACE\ExternalLiveries\` when you export or install a shared livery, and
+  to the project files and zips you save. Only when you install a shared livery with **Use it on my car** and a
+  new car, it adds that car to your garage (a file in `Saved Games\ACE\ProfileData\…\SavedCars`). A livery you delete from the app goes to the Recycle Bin; one you turn off goes to
   `Saved Games\ACE\ExternalLiveries_off`.
 - Nothing of the game is shipped with the app or sent anywhere.
