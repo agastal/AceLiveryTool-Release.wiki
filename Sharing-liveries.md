@@ -7,7 +7,9 @@ installed, linked to **their** car; and they see yours only if they have it. ACE
 
 ## Share yours
 
-1. **File → Manage liveries…**, the share icon next to the livery.
+1. While you paint it: **File → Share with other drivers…** (or **Export and share…** in the export window): the
+   livery is exported to the game first, so the zip holds what you painted. Or, for any livery already in the
+   game: **File → Manage liveries…**, the share icon next to the livery.
 2. Write your name (who installs it sees it) and **Save the zip…**.
 3. Send the zip to the other drivers. Race online with the car the livery is linked to.
 

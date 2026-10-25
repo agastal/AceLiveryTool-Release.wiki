@@ -7,7 +7,9 @@ installata, collegata alla **sua** auto; e lui vede la tua solo se ce l'ha. ACE 
 
 ## Condividere la tua
 
-1. **File → Gestisci le livree…**, l'icona di condivisione accanto alla livrea.
+1. Mentre la dipingi: **File → Condividi con altri piloti…** (o **Esporta e condividi…** nella finestra di
+   esportazione): la livrea viene prima esportata nel gioco, così lo zip contiene quello che hai dipinto. Oppure,
+   per qualsiasi livrea già nel gioco: **File → Gestisci le livree…**, l'icona di condivisione accanto alla livrea.
 2. Scrivi il tuo nome (lo vede chi la installa) e **Salva lo zip…**.
 3. Manda lo zip agli altri piloti. Corri online con l'auto a cui la livrea è collegata.
 
