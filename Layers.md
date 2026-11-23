@@ -10,7 +10,7 @@ Image or Texture layer. Hover a button to see its name.
 
 <table><tr>
 <td valign="top"><img src="https://github.com/agastal/AceLiveryTool-Release/raw/main/media/panel-en.png" alt="The sidebar with the buttons numbered" width="374"></td>
-<td valign="top"><ol start="8">
+<td valign="top"><ol start="9">
 <li><b>Visible</b>: the box shows or hides the layer.</li>
 <li><b>+ Paint</b>: a new layer to paint on.</li>
 <li><b>+ Text</b>: text to place on the car.</li>
@@ -32,6 +32,8 @@ Image or Texture layer. Hover a button to see its name.
   -100% to 100% (negative bends the other way).
 - **+ Image**: a PNG, JPG or SVG placed on the car: a logo, a number, a sponsor. It is projected on the body like a
   sticker, across panels and curves.
+- **Shape**: a figure drawn with the **Shape** tool (S): it stays editable, points, colour and fill (see
+  [Painting](Painting#tools)).
 - **+ Texture**: a whole texture already drawn on the UV layout elsewhere (in an image editor). **Alpha cut**
   makes clear the pixels less opaque than the cut, for example the layout's lines left in an exported PNG.
 
@@ -42,8 +44,9 @@ offered as a starting point.
 ## Placing images and text
 
 With the **Place** tool, drag on the car: the image follows the surface. In the layer's settings, **Width** (in
-centimetres) and **Rotation** (or, on the car, **Shift** + drag to resize and **Ctrl** + drag to turn); **On the other side too (symmetry)** repeats it mirrored on the other side so that
-text still reads; **Mirror the image** flips it.
+centimetres) and **Rotation** (or, on the car, **Shift** + drag to resize and **Ctrl** + drag to turn); **On the other side too (symmetry)** repeats it on the other side as a mirror
+image, as the car is; **Readable on the other side (not mirrored)** flips it back there, so that writing reads
+(on by default for text, off for images); **Mirror the image** flips it.
 
 ## Layer settings
 
@@ -57,8 +60,8 @@ text still reads; **Mirror the image** flips it.
 eraser shows, and the hidden parts are red on the car. **Invert** swaps them, **Remove** drops the mask. A fill with
 a mask is the quickest way to paint a clean area.
 
-The **Parts** tool (P) makes the mask with a click: the hood, a door, a bumper show, the rest is hidden (see
-[Painting](Painting#tools)). A mask made this way can be touched up with **Paint the mask** like any other.
+The **Parts** tool (P) makes the mask with a click: the hood, a door, a bumper show, the rest is hidden; its
+**Pen** mode with a path you draw, its **Colour** mode from a colour already painted (see [Painting](Painting#tools)). A mask made this way can be touched up with **Paint the mask** like any other.
 
 ## Base coat
 

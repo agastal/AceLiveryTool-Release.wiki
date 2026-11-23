@@ -18,6 +18,7 @@
 <li><b>Brush (B)</b>: paints on the selected paint layer.</li>
 <li><b>Eraser (E)</b>: erases from the selected paint layer.</li>
 <li><b>Gradient (G)</b>: fills the paint layer from one colour to another.</li>
+<li><b>Shape (S)</b>: draws a figure with points and curves, as a layer of its own.</li>
 <li><b>Place (M)</b>: click the car: puts the selected image or text there.</li>
 <li><b>Parts (P)</b>: shows the selected layer only on some parts: hood, doors, bumpers…</li>
 <li><b>Visible</b>: the box shows or hides the layer.</li>
@@ -33,7 +34,7 @@
 
 ## Moving around
 
-| | View tool | Brush, Eraser, Gradient, Place, Parts |
+| | View tool | Brush, Eraser, Gradient, Shape, Place, Parts |
 | --- | --- | --- |
 | Turn | left button | right button |
 | Zoom | wheel | wheel |
@@ -41,7 +42,7 @@
 
 ## Tools
 
-The tool buttons are icons: two turning arrows, a brush, an eraser, a striped rectangle, four arrows, a selection with a pointer.
+The tool buttons are icons: two turning arrows, a brush, an eraser, a striped rectangle, a figure with corner points, four arrows, a selection with a pointer.
 Hover one for its name and key.
 
 - **View** (V): turns the car; nothing is painted.
@@ -55,6 +56,15 @@ Hover one for its name and key.
   With **Left/right symmetry** the other side of the car is the same. While you drag it shows on the car, on release
   it stays; a click without a drag does nothing. When you are painting the layer's mask, the gradient hides the
   layer at the start and leaves it as it was at the end: the layer fades out.
+- **Shape** (S): click on the car for a corner point, click and drag for a curved point; click the first point to
+  close the figure, and it becomes a new **shape** layer above the selected one. Every shape stays editable: with a
+  shape layer selected, drag its points and handles (Alt: one handle alone) and change **Colour** and **Fill** at
+  any time. **Fill**: **Solid**, **Halftone dots** (**Spacing** in millimetres, **Dots** size, **Fade** that makes
+  them smaller towards **Direction**: comic-style and racing graphics), **Carbon**, **Chalk** or **Spray**. With
+  **Left/right symmetry** the other side gets it too; **Visible surfaces only** (on by default) leaves out what is
+  behind, through the car. **Esc** or **New shape** to draw another one; Backspace removes the last point while
+  drawing. The shape is taken as you see it: an aligned view (1, 3, 7) works best, and **Shape's view** puts back the
+  view it was drawn from. In the layer's settings, **Edit shape** takes it up again.
 - **Place** (M): click or drag on the car to put the selected image or text there; **Shift** + drag makes it larger
   or smaller, **Ctrl** + drag turns it (press Shift too for steps of 15°).
 - **Parts** (P): click a part of the car (the hood, a door, a bumper…) and the selected layer shows only there;
@@ -64,6 +74,14 @@ Hover one for its name and key.
     front, fenders included). Without it, or on the body shell (roof, sides, fenders), a click takes one piece.
   - **The other side too**: the matching part on the other side of the car as well.
 
+  Two more modes at the top of the tool:
+  - **Pen**: draw a closed path on the car as with the Shape tool (click: corner point, click and drag: curved point,
+    click the first point to close), then **Show inside** (Enter) or **Hide inside** (Shift+Enter): the layer shows
+    or hides inside the path, as you see it. **Visible surfaces only** leaves out what is behind; **Clear** (Esc)
+    starts again.
+  - **Colour**: click a colour on the car: the selected layer shows where the layers under it have that colour
+    (Shift+click: it hides there). **Tolerance**: how different it may be. Clicks add up.
+
   Then **Fill with the brush colour**, the brush, images and texts of that layer stay inside the parts. See
   [Layers](Layers#masks).
 
@@ -72,7 +90,7 @@ External Livery does not reach them, so the editor shows them in grey and does n
 
 ## Brush settings
 
-- **Brush**: eleven ready-made brushes, each with its preview: Hard round, Soft round, Spray, Chalk, Carbon fibre, Bristles,
+- **Brush**: twelve ready-made brushes, each with its preview: Hard round, Soft round, Spray, Chalk, Carbon fibre, Halftone dots, Bristles,
   Marker, Calligraphy nib, Spatter, Stipple, Stars. They set the tip and the variations; colour, radius and opacity
   stay yours, and everything can be changed afterwards.
 - **Colour**, **Radius** (in centimetres on the car; `[` and `]` change it), **Opacity**. A circle under the pointer
@@ -80,7 +98,8 @@ External Livery does not reach them, so the editor shows them in grey and does n
 - **Tip**: **Round** (with **Hardness**), **Spray** (speckles: **Density** and **Grain** in millimetres), **Chalk**
   (a grain fixed on the car, like rough paper: **Density** and **Grain**), **Carbon** (a carbon fibre weave in the
   brush's colour: dark grey for classic carbon; **Grain** is the width of a strand; **Fill with the brush colour**
-  then fills with carbon) or **Stamp** (star, square, stripe, splat,
+  then fills with carbon), **Halftone** (dots on a 45° grid, smaller where the brush is softer; **Grain** is the
+  spacing) or **Stamp** (star, square, stripe, splat,
   bristles, marker, nib, or **Load…** any image: its transparent parts, or light parts if it has no
   transparency, do not paint).
 - **Variations**: **Spacing** between dabs, **Rotation**, **Follows the stroke**, **Random rotation**, **Random

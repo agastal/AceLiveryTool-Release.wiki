@@ -18,9 +18,13 @@ only a setup signed by its publisher), closes, installs and opens again. Save yo
 
 | Keys | |
 | --- | --- |
-| V, B, E, G, M, P | View, Brush, Eraser, Gradient, Place, Parts |
+| V, B, E, G, S, M, P | View, Brush, Eraser, Gradient, Shape, Place, Parts |
 | Shift + drag, Ctrl + drag (Place) | resize, turn the image or text (Ctrl+Shift: steps of 15°) |
 | Shift+click (Parts) | hide the part instead of showing it |
+| Enter, Shift+Enter (Parts, Pen) | show, hide the layer inside the path |
+| Esc (Shape) | let go of the shape and draw a new one |
+| Backspace (Shape, Pen) | remove the last point |
+| Alt + drag a handle (Shape, Pen) | bend one side of the curve alone |
 | [ and ] | smaller / larger brush |
 | Shift + click (or drag) with the brush or eraser | a straight line from the end of the last stroke |
 | 1, 3, 7 (numpad or top row) | front, right side, top view; with Ctrl: back, left side, bottom |

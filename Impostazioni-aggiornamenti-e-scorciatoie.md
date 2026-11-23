@@ -19,9 +19,13 @@ progetto.
 
 | Tasti | |
 | --- | --- |
-| V, B, E, G, M, P | Vista, Pennello, Gomma, Sfumatura, Posiziona, Parti |
+| V, B, E, G, S, M, P | Vista, Pennello, Gomma, Sfumatura, Forma, Posiziona, Parti |
 | Maiusc + trascina, Ctrl + trascina (Posiziona) | ridimensiona, ruota l'immagine o il testo (Ctrl+Maiusc: a passi di 15°) |
 | Maiusc+clic (Parti) | nasconde la parte invece di mostrarla |
+| Invio, Maiusc+Invio (Parti, Penna) | mostra, nasconde il livello dentro il percorso |
+| Esc (Forma) | lascia la forma e ne disegna una nuova |
+| Backspace (Forma, Penna) | toglie l'ultimo punto |
+| Alt + trascina una maniglia (Forma, Penna) | piega un lato della curva da solo |
 | [ e ] | pennello più piccolo / più grande |
 | Maiusc + clic (o trascina) col pennello o la gomma | linea dritta dalla fine dell'ultimo tratto |
 | 1, 3, 7 (tastierino o riga dei numeri) | vista di fronte, lato destro, dall'alto; con Ctrl: retro, lato sinistro, dal basso |
